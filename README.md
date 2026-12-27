@@ -62,3 +62,4 @@ Extract it fully to the USB stick and launch from that folder every time, never 
 VLC is a trademark of VideoLAN. VLC Portable Latest is an unofficial portable build distributed independently and is not affiliated with or endorsed by the VideoLAN project.
 
 <!-- m:c5c3f3c8e9 -->
+
